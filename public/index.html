@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoWork - 智能任务平台</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 AutoWork 智能任务平台</h1>
+        <p class="subtitle">提交您的需求，AI自动处理</p>
+        
+        <form id="taskForm">
+            <div class="form-group">
+                <label>您的称呼：</label>
+                <input type="text" id="name" placeholder="请输入姓名" required>
+            </div>
+            
+            <div class="form-group">
+                <label>联系方式：</label>
+                <input type="text" id="contact" placeholder="微信/手机/邮箱" required>
+            </div>
+            
+            <div class="form-group">
+                <label>任务类型：</label>
+                <select id="taskType">
+                    <option value="code">📝 代码开发</option>
+                    <option value="data">📊 数据分析</option>
+                    <option value="doc">📋 文档撰写</option>
+                    <option value="automation">⚙️ 自动化脚本</option>
+                    <option value="other">📌 其他</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>任务描述：</label>
+                <textarea id="description" rows="5" placeholder="详细描述您的需求..." required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label>预算范围：</label>
+                <select id="budget">
+                    <option value="50-100">💰 50-100元</option>
+                    <option value="100-300">💰💰 100-300元</option>
+                    <option value="300-500">💰💰💰 300-500元</option>
+                    <option value="500+">💰💰💰💰 500元以上</option>
+                </select>
+            </div>
+            
+            <button type="submit">🚀 提交任务</button>
+        </form>
+        
+        <div id="result" class="result-box"></div>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
